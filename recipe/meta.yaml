@@ -3,7 +3,7 @@
 
 package:
   name: r-lamw
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 56403a09a27afa415524e6a315fed54d1340f33faddb5e2113d78347643859f9
 
 build:
-  number: 0
+  number: 1
   # Checking windows to see if it passes. Uncomment the line if it fails.
   # skip: true  # [win]
   rpaths:
